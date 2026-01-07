@@ -1,0 +1,125 @@
+.card {
+    background-color: rgb(206, 216, 234);
+    border-radius: 10px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.dark {
+    color: white;
+}
+
+.dark .card {
+    background-color: rgb(14, 21, 37);
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.heading {
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    margin-left: 5px;
+}
+
+.toggle {
+    background: rgb(206, 216, 234);
+    font-size: medium;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.toggle:hover {
+    background: rgb(184, 194, 213);
+}
+
+.dark .toggle:hover {
+    background-color: rgb(7, 13, 29);
+}
+
+.dark .toggle {
+    background-color: rgb(14, 21, 37);
+    color: white;
+    font-size: medium;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.bar {
+    padding: 8px;
+    margin: 10px 5px;
+    width: 67%;
+    border-radius: 15px;
+    border: none;
+}
+
+.search {
+    background-color: rgb(41, 74, 136);
+    color: white;
+    padding: 10px;
+    width: 24%;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.search:hover {
+    background-color: rgb(21, 47, 94);
+}
+
+.loading {
+    color: azure;
+}
+
+.error {
+    color: red;
+    text-align: center;
+}
+
+.details {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.deatils svg {
+    margin: 10px 0;
+}
+
+@media (max-width: 480px) {
+    .card {
+        padding: 20px;
+    }
+
+    .details {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
+
+.forecast {
+    display: flex;
+    margin-top: 15px;
+    justify-content: space-between;
+}
+
+.for-card {
+    padding: 8px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 0.8rem;
+    width: 45px;
+    background-color: rgb(188, 197, 214);
+}
+
+.dark .for-card {
+    background-color: rgb(9, 14, 26);
+}
